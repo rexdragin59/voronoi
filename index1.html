@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Voronoi diagram demo</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+<div>
+	<p style="font-size:30px; user-select: none;">Voronoi diagram demo: touch screen or click mouse to add particles</p>
+	<canvas id="myCanvas" width="600" height="480" style="border:2 px solid black;"></canvas>
+	<p id="errorMarquee">Javascript did not compile</p>
+	<!-- "Javascript did not compile" will be the default text for errorMarque, since syntax errors cause compilation to abort, and all changes to errorMarquee in the javascript will be skipped over -->
+	<p style="user-select: none;">Press (p) to toggle game pause, (o) to toggle debug flail pause, (.) to advance 1 frame, press (8), (9) to zoom out/in of cursor, (0) to reset camera, wasd to pan camera</p>
+	<div id="fpsDisplay" style="user-select: none;">FPS:</div>
+	<!--use style="user-select: none;" to prevent dragged mouse from selecting any HTML tags-->
+</div>
+<script type="module" src="./GameEngine.js"></script>
+</html>
